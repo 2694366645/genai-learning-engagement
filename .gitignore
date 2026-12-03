@@ -1,0 +1,49 @@
+# === 原始大数据集与视频文件（放本地或 Google Drive，不传 GitHub）===
+data/raw/*
+!data/raw/.gitkeep
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.h5
+*.hdf5
+*.edf
+*.mat
+
+# === 大模型权重与训练 Checkpoint（放 Google Drive / Hugging Face）===
+checkpoints/
+outputs/
+wandb/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.ckpt
+adapter_model.*
+
+# === 密钥与环境变量（绝对禁止上传！）===
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+*api_key*
+
+# === Python & Jupyter 缓存 ===
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# === 系统与编辑器临时文件 ===
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+~$*.xlsx
+~$*.pptx
